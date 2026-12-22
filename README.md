@@ -129,7 +129,7 @@ credit line `get_asset` returns. Code: MIT.
 <br>
 
 <p align="center">
-  <sub>Made by CodePawl, a 3D research company in Vietnam.</sub>
+  <sub>Made by CodePawl, a small AI engineering lab in Vietnam.</sub>
   <br>
   <sub>
     <a href="https://codepawl.com">Website</a> |
